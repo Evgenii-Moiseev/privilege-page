@@ -16,3 +16,13 @@
 
 ## Скриншоты
 
+<img width="1465" height="1116" alt="Страница «Привилегии»: header, intro, card" src="https://github.com/user-attachments/assets/a0526e61-2c9c-402a-8caa-6c834f6b3090" />
+<img width="1465" height="1043" alt="Страница «Привилегии»: profit, bonus, application" src="https://github.com/user-attachments/assets/eebeb96c-55b8-4180-9bd7-cad28562ba45" />
+<img width="1465" height="934" alt="Страница «Привилегии»: subscriptions, connect" src="https://github.com/user-attachments/assets/22241a4d-8c00-497a-b18e-c3f09e4d06a8" />
+<img width="1465" height="904" alt="Страница «Привилегии»: benefit, faq" src="https://github.com/user-attachments/assets/7d6cf3fd-8091-4e38-b14d-9f029030c6a8" />
+<img width="1465" height="596" alt="Страница «Привилегии»: footer" src="https://github.com/user-attachments/assets/a4e60120-da03-4e34-b69e-946ba075aa03" />
+
+
+
+
+
