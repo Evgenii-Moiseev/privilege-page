@@ -1,0 +1,89 @@
+.profit {
+  padding: 30px 0;
+
+  @include vp-768 {
+    padding: 47px 0 30px 0;
+  }
+
+  @include vp-1024 {
+    padding: 72px 0 50px 0;
+  }
+
+  @include vp-1304 {
+    padding: 81px 0 60px 0;
+  }
+
+  &__wrap {
+    position: relative;
+    padding: 16px 20px;
+    border-radius: 16px;
+    background-color: $color-alice-blue;
+
+    @include vp-768 {
+      padding: 25px;
+    }
+
+    @include vp-1024 {
+      padding: 48px 100px;
+    }
+
+    @include vp-1304 {
+      padding: 48px 120px;
+    }
+  }
+
+  &__descr {
+    max-width: 60%;
+  }
+
+  &__title {
+    margin: 0 0 8px 0;
+    font-weight: 600;
+    font-size: 18px;
+    line-height: 24px;
+    color: $color-black-russian;
+
+    @include vp-1024 {
+      font-size: 24px;
+      line-height: 28px;
+    }
+  }
+
+  &__text {
+    margin: 0;
+    font-size: 14px;
+    line-height: 18px;
+    color: $color-black-russian;
+
+    @include vp-1024 {
+      font-size: 16px;
+      line-height: 22px;
+    }
+  }
+
+  &__img {
+    position: absolute;
+    right: 0;
+    bottom: 8px;
+    width: 125px;
+    height: 84px;
+
+    @include vp-768 {
+      width: 174px;
+      height: 116px;
+      right: 40px;
+      bottom: 0;
+    }
+
+    @include vp-1024 {
+      width: 260px;
+      height: 175px;
+      right: 40px;
+      bottom: 0;
+    }
+
+    @include vp-1304 {
+      right: 184px;
+    }
+  }
+}
